@@ -1,3 +1,4 @@
+import com.shashi.service.ICartService;
 package com.shashi.service.impl;
 
 import java.sql.Connection;
@@ -13,7 +14,7 @@ import com.shashi.beans.ProductBean;
 import com.shashi.service.CartService;
 import com.shashi.utility.DBUtil;
 
-public class CartServiceImpl implements CartService {
+public class CartServiceImpl implements CartService, ICartService { {
 
 	@Override
 	public String addProductToCart(String userId, String prodId, int prodQty) {
