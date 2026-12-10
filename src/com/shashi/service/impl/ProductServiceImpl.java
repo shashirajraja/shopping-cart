@@ -1,3 +1,4 @@
+import com.shashi.service.IProductService;
 package com.shashi.service.impl;
 
 import java.io.InputStream;
@@ -15,7 +16,7 @@ import com.shashi.utility.DBUtil;
 import com.shashi.utility.IDUtil;
 import com.shashi.utility.MailMessage;
 
-public class ProductServiceImpl implements ProductService {
+public class ProductServiceImpl implements ProductService, IProductService { {
 
 	@Override
 	public String addProduct(String prodName, String prodType, String prodInfo, double prodPrice, int prodQuantity,

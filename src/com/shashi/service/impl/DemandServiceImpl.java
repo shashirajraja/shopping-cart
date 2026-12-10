@@ -1,3 +1,4 @@
+import com.shashi.service.IDemandService;
 package com.shashi.service.impl;
 
 import java.sql.Connection;
@@ -14,7 +15,7 @@ import com.shashi.utility.DBUtil;
 //not available at the time of purchase by any customer
 //the customer will receive mail once the product is avaible
 //back into the store
-public class DemandServiceImpl implements DemandService {
+public class DemandServiceImpl implements DemandService, IDemandService {
 
 	@Override
 	public boolean addProduct(String userId, String prodId, int demandQty) {
